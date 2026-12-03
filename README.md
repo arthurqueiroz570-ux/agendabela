@@ -101,4 +101,4 @@ Prefixo `/api`. Autenticação por `Authorization: Bearer <token>`.
 ## Uso de Inteligência Artificial
 
 O código-base foi gerado com apoio do assistente Claude (Anthropic) a partir da arquitetura e dos requisitos das
-Fases 1 e 2, e revisado pela equipe. Detalhes em [`Registro_de_Utilização_da_IA.pdf`](./Registro_de_Utilização_da_IA.pdf).
+Fases 1 e 2. Detalhes em [`Registro_de_Utilização_da_IA.pdf`](./Registro_de_Utilização_da_IA.pdf).
